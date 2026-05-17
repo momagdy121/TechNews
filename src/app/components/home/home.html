@@ -1,0 +1,15 @@
+<div class="container-fluid bg-light min-vh-100 py-3">
+  <app-home-navbar />
+
+  <div class="row g-4">
+    <div class="col-lg-7">
+      <app-home-posts [post]="post" />
+    </div>
+
+    <div class="col-lg-5">
+      <app-home-submit-form (postSubmitted)="onPostSubmitted($event)" />
+    </div>
+  </div>
+
+  <app-home-footer />
+</div>
